@@ -3,38 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="QuickBite - Fresh, delicious food delivered fast right to your doorstep.">
-  <title>QuickBite Food Delivery</title>
+  <meta name="description" content="QuickBite Reserve - Haute cuisine and artisanal gastronomic delicacies delivered directly to your private residence.">
+  <title>QuickBite Reserve | Haute Cuisine & Luxury Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="app1.css">
 </head>
 <body>
-  <!-- Header Navigation -->
+  <!-- Luxury Navigation Header -->
   <header class="navbar">
     <div class="nav-container">
       <div class="brand">
-        <span class="brand-icon">🍔</span>
-        <h1>QuickBite</h1>
+        <span class="brand-emblem">⚜</span>
+        <div class="brand-titles">
+          <h1>QuickBite</h1>
+          <span class="brand-tagline">RESERVE GASTRONOMIE</span>
+        </div>
       </div>
       <nav class="nav-links">
-        <a href="#menu" class="nav-link">Menu</a>
-        <a href="#about" class="nav-link">About Us</a>
+        <a href="#menu" class="nav-link">Culinary Menu</a>
+        <a href="#about" class="nav-link">Our Maison</a>
         <a href="#cart" class="cart-nav-btn" id="cart-nav-link">
-          🛒 Cart
+          <span class="cart-icon">✦</span> Order Basket
           <span id="cart-count" class="badge">0</span>
         </a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero Banner -->
+  <!-- Haute Hero Banner -->
   <section class="hero-banner">
+    <div class="hero-overlay"></div>
     <div class="hero-content">
-      <h2>Craving Delicious Food Delivered Fast?</h2>
-      <p>Order freshly prepared meals from top chefs and get them delivered hot to your door in under 30 minutes.</p>
+      <span class="hero-eyebrow">MICHELIN-INSPIRED HOME DELIVERY</span>
+      <h2>Exceptional Epicurean Delights, Delivered with Grace</h2>
+      <p>Indulge in meticulously crafted culinary artistry from premier master chefs, delivered with white-glove precision and temperature control.</p>
       <div class="hero-features">
-        <span class="feature-pill">⏱️ 30 Min Delivery</span>
-        <span class="feature-pill">🚴 Free Delivery Over $25</span>
-        <span class="feature-pill">⭐ 4.9/5 Rating</span>
+        <span class="feature-pill">⚜ Chilled &amp; Thermal Lock Transport</span>
+        <span class="feature-pill">✦ Complimentary Delivery on Orders &gt; $50</span>
+        <span class="feature-pill">★ 4.97 Gastronomic Distinction</span>
       </div>
     </div>
   </section>
@@ -44,199 +52,337 @@
     <!-- Menu Section -->
     <section id="menu" class="menu-section">
       <div class="menu-header">
-        <div>
-          <h2>Explore Our Menu</h2>
-          <p class="subtitle">Choose from handcrafted gourmet meals, snacks, and refreshing drinks.</p>
+        <div class="menu-header-text">
+          <span class="section-label">THE CATALOG</span>
+          <h2>Artisanal Selections</h2>
+          <p class="subtitle">Savor bespoke creations prepared with sustainably sourced, rare ingredients.</p>
         </div>
       </div>
 
       <!-- Search and Filter Controls -->
       <div class="controls-container">
         <div class="search-box">
-          <span class="search-icon">🔍</span>
-          <input type="text" id="search-input" placeholder="Search dishes, ingredients..." aria-label="Search dishes">
+          <span class="search-icon">✦</span>
+          <input type="text" id="search-input" placeholder="Search gourmet dishes, vintage pairings..." aria-label="Search dishes">
           <button type="button" id="clear-search" class="btn-clear" title="Clear search">✕</button>
         </div>
 
         <div class="category-filters" role="tablist" aria-label="Dish categories">
-          <button class="filter-btn active" data-category="all">All Dishes</button>
-          <button class="filter-btn" data-category="burgers">Burgers</button>
-          <button class="filter-btn" data-category="pizza">Pizza</button>
-          <button class="filter-btn" data-category="chicken">Chicken</button>
-          <button class="filter-btn" data-category="healthy">Healthy & Salads</button>
-          <button class="filter-btn" data-category="desserts">Desserts</button>
+          <button class="filter-btn active" data-category="all">Complete Collection</button>
+          <button class="filter-btn" data-category="burgers">Grand Burgers</button>
+          <button class="filter-btn" data-category="pizza">Artisan Pizzas</button>
+          <button class="filter-btn" data-category="chicken">Poultry &amp; Game</button>
+          <button class="filter-btn" data-category="healthy">Salads &amp; Garden</button>
+          <button class="filter-btn" data-category="desserts">Pâtisserie &amp; Dolci</button>
         </div>
       </div>
 
       <!-- Menu Items Grid -->
       <div class="menu-grid" id="menu-grid">
         <article class="food-card" data-id="1" data-category="burgers" data-name="Classic Cheeseburger" data-price="9.99">
-          <div class="food-badge">Chef's Pick</div>
+          <div class="food-badge">Chef's Reserve</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🍔</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Burgers</span>
+              <span class="category-tag">Grand Burger</span>
               <span class="rating">★ 4.8</span>
             </div>
             <h3>Classic Cheeseburger</h3>
-            <p class="dish-desc">Juicy grilled beef patty, melted cheddar, crisp lettuce, ripe tomatoes, and secret house sauce in a toasted brioche bun.</p>
+            <p class="dish-desc">Prime aged Angus patty, artisan sharp cheddar, butterhead crisp lettuce, heirloom tomato, and house truffle remoulade on gilded brioche.</p>
             <div class="card-footer">
               <span class="price">$9.99</span>
-              <button class="add-btn" data-id="1" aria-label="Add Classic Cheeseburger to cart">Add to Cart</button>
+              <button class="add-btn" data-id="1" aria-label="Add Classic Cheeseburger to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="2" data-category="pizza" data-name="Margherita Pizza" data-price="12.99">
-          <div class="food-badge">Vegetarian</div>
+          <div class="food-badge">DOP Certified</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🍕</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Pizza</span>
+              <span class="category-tag">Artisan Pizza</span>
               <span class="rating">★ 4.9</span>
             </div>
             <h3>Margherita Pizza</h3>
-            <p class="dish-desc">Wood-fired artisan dough topped with San Marzano tomato sauce, fresh buffalo mozzarella, fragrant basil leaves, and extra virgin olive oil.</p>
+            <p class="dish-desc">Wood-fired 72-hour sourdough, San Marzano DOP reduction, fresh hand-pulled buffalo mozzarella, cold-pressed Ligurian olive oil, and sweet basil.</p>
             <div class="card-footer">
               <span class="price">$12.99</span>
-              <button class="add-btn" data-id="2" aria-label="Add Margherita Pizza to cart">Add to Cart</button>
+              <button class="add-btn" data-id="2" aria-label="Add Margherita Pizza to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="3" data-category="chicken" data-name="Crispy Fried Chicken" data-price="11.49">
-          <div class="food-badge">Crispy & Spicy</div>
+          <div class="food-badge">Heritage Farm</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🍗</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Chicken</span>
+              <span class="category-tag">Poultry</span>
               <span class="rating">★ 4.7</span>
             </div>
             <h3>Crispy Fried Chicken</h3>
-            <p class="dish-desc">Golden, crispy-coated tender chicken seasoned with our secret 11-spice blend, served with garlic herb dip.</p>
+            <p class="dish-desc">Free-range organic chicken steeped in buttermilk and aromatic herbs, crisped in clarified butter, accompanied by black garlic honey dip.</p>
             <div class="card-footer">
               <span class="price">$11.49</span>
-              <button class="add-btn" data-id="3" aria-label="Add Crispy Fried Chicken to cart">Add to Cart</button>
+              <button class="add-btn" data-id="3" aria-label="Add Crispy Fried Chicken to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="4" data-category="healthy" data-name="Fresh Garden Salad" data-price="7.99">
-          <div class="food-badge">Low Calorie</div>
+          <div class="food-badge">Botanical</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🥗</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Healthy & Salads</span>
+              <span class="category-tag">Salads &amp; Garden</span>
               <span class="rating">★ 4.6</span>
             </div>
             <h3>Fresh Garden Salad</h3>
-            <p class="dish-desc">Crisp baby greens, cherry tomatoes, Persian cucumbers, avocado slices, and toasted seeds tossed in lemon-herb vinaigrette.</p>
+            <p class="dish-desc">Tender hydroponic shoots, sweet sun-kissed heirloom berries, Persian baby cucumbers, Haas avocado, and champagne citrus vinaigrette.</p>
             <div class="card-footer">
               <span class="price">$7.99</span>
-              <button class="add-btn" data-id="4" aria-label="Add Fresh Garden Salad to cart">Add to Cart</button>
+              <button class="add-btn" data-id="4" aria-label="Add Fresh Garden Salad to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="5" data-category="burgers" data-name="Smoky BBQ Bacon Burger" data-price="13.49">
-          <div class="food-badge">Popular</div>
+          <div class="food-badge">Signature</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🥓</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Burgers</span>
+              <span class="category-tag">Grand Burger</span>
               <span class="rating">★ 4.9</span>
             </div>
             <h3>Smoky BBQ Bacon Burger</h3>
-            <p class="dish-desc">Double Angus beef patties, applewood smoked bacon, caramelized onions, smoked gouda cheese, and tangy chipotle BBQ sauce.</p>
+            <p class="dish-desc">Double Wagyu blend, thick-cut Berkshire applewood bacon, shallot confit, aged smoked Gruyère, and 12-year bourbon gastrique BBQ.</p>
             <div class="card-footer">
               <span class="price">$13.49</span>
-              <button class="add-btn" data-id="5" aria-label="Add Smoky BBQ Bacon Burger to cart">Add to Cart</button>
+              <button class="add-btn" data-id="5" aria-label="Add Smoky BBQ Bacon Burger to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="6" data-category="pizza" data-name="Pepperoni Supreme Pizza" data-price="14.99">
-          <div class="food-badge">Best Seller</div>
+          <div class="food-badge">Prime Selection</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🍕</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Pizza</span>
+              <span class="category-tag">Artisan Pizza</span>
               <span class="rating">★ 4.8</span>
             </div>
             <h3>Pepperoni Supreme Pizza</h3>
-            <p class="dish-desc">Layered with crisp cupping pepperoni, mozzarella, bell peppers, black olives, and Italian herbs over rich marinara sauce.</p>
+            <p class="dish-desc">Slow-cured Calabrian salame, hot-honey drizzle, smoked provolone, roasted Piquillo peppers, and fresh wild oregano on charred crust.</p>
             <div class="card-footer">
               <span class="price">$14.99</span>
-              <button class="add-btn" data-id="6" aria-label="Add Pepperoni Supreme Pizza to cart">Add to Cart</button>
+              <button class="add-btn" data-id="6" aria-label="Add Pepperoni Supreme Pizza to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="7" data-category="desserts" data-name="Decadent Chocolate Lava Cake" data-price="6.49">
-          <div class="food-badge">Sweet Tooth</div>
+          <div class="food-badge">Grand Cru</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🍫</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Desserts</span>
+              <span class="category-tag">Pâtisserie</span>
               <span class="rating">★ 4.9</span>
             </div>
             <h3>Decadent Chocolate Lava Cake</h3>
-            <p class="dish-desc">Warm dark chocolate sponge cake with a molten Belgian chocolate center, dusted with powdered sugar.</p>
+            <p class="dish-desc">70% Valrhona single-origin warm molten fondant, Madagascar Bourbon vanilla infusion, adorned with delicate 24k edible gold dust.</p>
             <div class="card-footer">
               <span class="price">$6.49</span>
-              <button class="add-btn" data-id="7" aria-label="Add Decadent Chocolate Lava Cake to cart">Add to Cart</button>
+              <button class="add-btn" data-id="7" aria-label="Add Decadent Chocolate Lava Cake to cart">Add to Basket</button>
             </div>
           </div>
         </article>
 
         <article class="food-card" data-id="8" data-category="healthy" data-name="Mediterranean Quinoa Bowl" data-price="10.99">
-          <div class="food-badge">Vegan</div>
+          <div class="food-badge">Plant Artistry</div>
           <div class="food-img-wrapper">
             <span class="food-emoji">🥙</span>
           </div>
           <div class="food-info">
             <div class="food-meta">
-              <span class="category-tag">Healthy & Salads</span>
+              <span class="category-tag">Salads &amp; Garden</span>
               <span class="rating">★ 4.7</span>
             </div>
             <h3>Mediterranean Quinoa Bowl</h3>
-            <p class="dish-desc">Fluffy tricolor quinoa, roasted chickpeas, Kalamata olives, diced cucumbers, tahini drizzle, and fresh parsley.</p>
+            <p class="dish-desc">Royal Andean quinoa, roasted spiced chickpeas, Greek Kalamata tapenade, English cucumber ribbons, and golden sesame emulsion.</p>
             <div class="card-footer">
               <span class="price">$10.99</span>
-              <button class="add-btn" data-id="8" aria-label="Add Mediterranean Quinoa Bowl to cart">Add to Cart</button>
+              <button class="add-btn" data-id="8" aria-label="Add Mediterranean Quinoa Bowl to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Luxury Gourmet Additions -->
+        <article class="food-card" data-id="9" data-category="burgers" data-name="Truffle Wagyu Smash Burger" data-price="24.99">
+          <div class="food-badge">Prestige Reserve</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🍔</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Grand Burger</span>
+              <span class="rating">★ 5.0</span>
+            </div>
+            <h3>Truffle Wagyu Smash Burger</h3>
+            <p class="dish-desc">A5 Miyazaki Wagyu beef smashed crisp, Perigord black truffle shavings, 24-month Comté cheese, and black garlic aioli on gold-leaf brioche.</p>
+            <div class="card-footer">
+              <span class="price">$24.99</span>
+              <button class="add-btn" data-id="9" aria-label="Add Truffle Wagyu Smash Burger to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="10" data-category="pizza" data-name="Maine Lobster &amp; Burrata Flatbread" data-price="28.50">
+          <div class="food-badge">Ocean Grandeur</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🦞</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Artisan Pizza</span>
+              <span class="rating">★ 4.9</span>
+            </div>
+            <h3>Maine Lobster &amp; Burrata Flatbread</h3>
+            <p class="dish-desc">Butter-poached cold-water Maine lobster claw, artisanal Pugliese burrata, heirloom confit tomatoes, caviar pearls, and fresh tarragon blossoms.</p>
+            <div class="card-footer">
+              <span class="price">$28.50</span>
+              <button class="add-btn" data-id="10" aria-label="Add Maine Lobster & Burrata Flatbread to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="11" data-category="chicken" data-name="Saffron Herb Roasted Chicken" data-price="22.95">
+          <div class="food-badge">Royal Roast</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🍗</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Poultry &amp; Game</span>
+              <span class="rating">★ 4.9</span>
+            </div>
+            <h3>Saffron Herb Roasted Chicken</h3>
+            <p class="dish-desc">Slow-roasted heritage French poussin infused with Persian saffron, wild mountain thyme jus, caramelized baby shallots, and lemon confit glaze.</p>
+            <div class="card-footer">
+              <span class="price">$22.95</span>
+              <button class="add-btn" data-id="11" aria-label="Add Saffron Herb Roasted Chicken to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="12" data-category="healthy" data-name="Caviar &amp; Citrus Salad" data-price="21.50">
+          <div class="food-badge">Caviar Maison</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🥗</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Salads &amp; Garden</span>
+              <span class="rating">★ 4.8</span>
+            </div>
+            <h3>Caviar &amp; Citrus Salad</h3>
+            <p class="dish-desc">Imperial Siberian Sturgeon caviar, Sicilian blood orange carpaccio, shaved heirloom fennel, wild mache greens, and vintage champagne vinaigrette.</p>
+            <div class="card-footer">
+              <span class="price">$21.50</span>
+              <button class="add-btn" data-id="12" aria-label="Add Caviar & Citrus Salad to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="13" data-category="desserts" data-name="Gold Leaf Madagascar Vanilla Bean Mousse" data-price="15.99">
+          <div class="food-badge">Imperial Pâtisserie</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">✨</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Pâtisserie</span>
+              <span class="rating">★ 5.0</span>
+            </div>
+            <h3>Gold Leaf Madagascar Vanilla Bean Mousse</h3>
+            <p class="dish-desc">Grand Cru Bourbon vanilla whipped chantilly mousse, caramelized almond praline crust, draped in 24k Florentine gold leaf and wild berry coulis.</p>
+            <div class="card-footer">
+              <span class="price">$15.99</span>
+              <button class="add-btn" data-id="13" aria-label="Add Gold Leaf Madagascar Vanilla Bean Mousse to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="14" data-category="burgers" data-name="Duck Confit &amp; Foie Gras Burger" data-price="29.00">
+          <div class="food-badge">Haute Bistro</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🍔</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Grand Burger</span>
+              <span class="rating">★ 4.9</span>
+            </div>
+            <h3>Duck Confit &amp; Foie Gras Burger</h3>
+            <p class="dish-desc">Tender slow-braised duck leg confit, pan-seared Hudson Valley foie gras medallion, Mission fig balsamic reduction, and upland cress on milk brioche.</p>
+            <div class="card-footer">
+              <span class="price">$29.00</span>
+              <button class="add-btn" data-id="14" aria-label="Add Duck Confit & Foie Gras Burger to cart">Add to Basket</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card" data-id="15" data-category="pizza" data-name="Wild Morel &amp; Black Truffle Tart" data-price="26.50">
+          <div class="food-badge">Seasonal Forage</div>
+          <div class="food-img-wrapper">
+            <span class="food-emoji">🍕</span>
+          </div>
+          <div class="food-info">
+            <div class="food-meta">
+              <span class="category-tag">Artisan Pizza</span>
+              <span class="rating">★ 4.9</span>
+            </div>
+            <h3>Wild Morel &amp; Black Truffle Tart</h3>
+            <p class="dish-desc">Charred artisanal dough topped with Fontina Val d'Aosta, pan-roasted wild morel mushrooms, fresh black winter truffle shavings, and white truffle oil drizzle.</p>
+            <div class="card-footer">
+              <span class="price">$26.50</span>
+              <button class="add-btn" data-id="15" aria-label="Add Wild Morel & Black Truffle Tart to cart">Add to Basket</button>
             </div>
           </div>
         </article>
       </div>
 
       <div id="no-results" class="no-results hidden">
-        <p>No dishes found matching your search.</p>
+        <p>No gastronomic creations found matching your refined criteria.</p>
       </div>
     </section>
 
     <!-- Cart Aside Panel -->
     <aside id="cart" class="cart-panel" aria-label="Shopping Cart">
       <div class="cart-header">
-        <h2>Your Order</h2>
-        <button id="clear-cart-btn" class="btn-clear-cart" title="Clear all items">Clear</button>
+        <div class="cart-title-wrap">
+          <span class="cart-label">SELECTION</span>
+          <h2>Your Order</h2>
+        </div>
+        <button id="clear-cart-btn" class="btn-clear-cart" title="Clear all items">Clear Basket</button>
       </div>
 
       <ul id="cart-items" class="cart-list">
-        <li class="empty-msg">Your cart is empty</li>
+        <li class="empty-msg">Your culinary basket is empty</li>
       </ul>
 
       <div class="cart-breakdown">
@@ -245,16 +391,16 @@
           <span id="subtotal-price">$0.00</span>
         </div>
         <div class="summary-row">
-          <span>Delivery Fee</span>
+          <span>White Glove Delivery</span>
           <span id="delivery-fee">$0.00</span>
         </div>
         <div class="summary-row cart-total">
-          <span>Total:</span>
+          <span>Total Due:</span>
           <strong id="total-price">$0.00</strong>
         </div>
       </div>
 
-      <button id="checkout-btn" class="btn-primary full-width" disabled>Proceed to Checkout</button>
+      <button id="checkout-btn" class="btn-primary full-width" disabled>Proceed to Private Checkout</button>
     </aside>
   </main>
 
@@ -262,41 +408,44 @@
   <div id="checkout-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="modal-title">Delivery & Payment Checkout</h3>
+        <div>
+          <span class="modal-subtitle">RESERVE DINING CONCIERGE</span>
+          <h3 id="modal-title">Delivery &amp; Payment Verification</h3>
+        </div>
         <button type="button" id="close-modal-btn" class="btn-close" aria-label="Close modal">&times;</button>
       </div>
 
       <form id="checkout-form" class="checkout-form" novalidate>
         <!-- Delivery Section -->
         <fieldset class="form-section">
-          <legend>📍 Delivery Information</legend>
+          <legend>📍 Private Residence &amp; Guest Details</legend>
           <div class="form-group">
             <label for="customer-name">Full Name *</label>
-            <input type="text" id="customer-name" name="name" required placeholder="John Doe">
+            <input type="text" id="customer-name" name="name" required placeholder="Lord / Lady Johnathan Vance">
             <span class="error-msg" id="name-error"></span>
           </div>
 
           <div class="form-group">
-            <label for="customer-phone">Phone Number *</label>
-            <input type="tel" id="customer-phone" name="phone" required placeholder="(555) 000-0000">
+            <label for="customer-phone">Direct Telephone *</label>
+            <input type="tel" id="customer-phone" name="phone" required placeholder="+1 (555) 019-2834">
             <span class="error-msg" id="phone-error"></span>
           </div>
 
           <div class="form-group">
-            <label for="customer-address">Delivery Address *</label>
-            <input type="text" id="customer-address" name="address" required placeholder="123 Flavor Street, Apt 4B">
+            <label for="customer-address">Residence / Estate Address *</label>
+            <input type="text" id="customer-address" name="address" required placeholder="740 Park Avenue, Penthouse B">
             <span class="error-msg" id="address-error"></span>
           </div>
 
           <div class="form-row">
             <div class="form-group">
               <label for="customer-city">City *</label>
-              <input type="text" id="customer-city" name="city" required placeholder="Metro City">
+              <input type="text" id="customer-city" name="city" required placeholder="Manhattan">
               <span class="error-msg" id="city-error"></span>
             </div>
             <div class="form-group">
-              <label for="customer-zip">Zip Code *</label>
-              <input type="text" id="customer-zip" name="zip" required placeholder="10001">
+              <label for="customer-zip">Postal Code *</label>
+              <input type="text" id="customer-zip" name="zip" required placeholder="10021">
               <span class="error-msg" id="zip-error"></span>
             </div>
           </div>
@@ -304,33 +453,33 @@
 
         <!-- Payment Section -->
         <fieldset class="form-section">
-          <legend>💳 Payment Method</legend>
+          <legend>💳 Secure Settlement Method</legend>
           <div class="payment-options">
             <label class="radio-label">
               <input type="radio" name="payment-method" value="card" checked>
-              <span>Credit / Debit Card</span>
+              <span>Black Card / Credit Card</span>
             </label>
             <label class="radio-label">
               <input type="radio" name="payment-method" value="cod">
-              <span>Cash on Delivery</span>
+              <span>Cashier Settlement on Arrival</span>
             </label>
           </div>
 
           <div id="card-fields" class="card-fields">
             <div class="form-group">
               <label for="card-number">Card Number *</label>
-              <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+              <input type="text" id="card-number" name="card-number" placeholder="4000 1234 5678 9010" maxlength="19">
               <span class="error-msg" id="card-error"></span>
             </div>
             <div class="form-row">
               <div class="form-group">
                 <label for="card-expiry">Expiry (MM/YY) *</label>
-                <input type="text" id="card-expiry" name="card-expiry" placeholder="12/26" maxlength="5">
+                <input type="text" id="card-expiry" name="card-expiry" placeholder="09/28" maxlength="5">
                 <span class="error-msg" id="expiry-error"></span>
               </div>
               <div class="form-group">
                 <label for="card-cvv">CVV *</label>
-                <input type="password" id="card-cvv" name="card-cvv" placeholder="123" maxlength="4">
+                <input type="password" id="card-cvv" name="card-cvv" placeholder="888" maxlength="4">
                 <span class="error-msg" id="cvv-error"></span>
               </div>
             </div>
@@ -338,13 +487,13 @@
         </fieldset>
 
         <div class="modal-summary">
-          <span>Amount Due:</span>
+          <span>Grand Total:</span>
           <strong id="modal-total-price">$0.00</strong>
         </div>
 
         <div class="modal-actions">
-          <button type="button" id="cancel-order-btn" class="btn-secondary">Cancel</button>
-          <button type="submit" id="place-order-btn" class="btn-primary">Confirm &amp; Place Order</button>
+          <button type="button" id="cancel-order-btn" class="btn-secondary">Discard</button>
+          <button type="submit" id="place-order-btn" class="btn-primary">Confirm &amp; Authorize Order</button>
         </div>
       </form>
     </div>
@@ -357,27 +506,27 @@
   <footer class="page-footer" id="about">
     <div class="footer-container">
       <div class="footer-col">
-        <h3>QuickBite</h3>
-        <p>Speedy, piping-hot meals delivered straight from local top-tier kitchens to your doorstep.</p>
+        <div class="footer-brand-title">⚜ QuickBite Reserve</div>
+        <p>Curated fine dining delivered with thermal perfection, celebrating international culinary masters and sustainable terroir.</p>
       </div>
       <div class="footer-col">
-        <h4>Quick Links</h4>
+        <h4>Privileged Access</h4>
         <ul>
-          <li><a href="#menu">Full Menu</a></li>
-          <li><a href="#cart">View Cart</a></li>
-          <li><a href="#">Special Offers</a></li>
-          <li><a href="#">FAQs &amp; Help</a></li>
+          <li><a href="#menu">Seasonal Menu</a></li>
+          <li><a href="#cart">Your Selection</a></li>
+          <li><a href="#">Sommelier Pairings</a></li>
+          <li><a href="#">Private Dining Inquiries</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Opening Hours</h4>
-        <p>Monday - Thursday: 10:00 AM - 11:00 PM</p>
-        <p>Friday - Sunday: 10:00 AM - 1:00 AM</p>
-        <p>Support: support@quickbite.com</p>
+        <h4>Service Hours</h4>
+        <p>Monday – Thursday: 11:30 AM – 11:00 PM</p>
+        <p>Friday – Sunday: 11:30 AM – Midnight</p>
+        <p>Concierge: concierge@quickbite-reserve.com</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 QuickBite Food Delivery. All rights reserved.</p>
+      <p>&copy; 2025 QuickBite Reserve Gastronomie. All rights reserved.</p>
     </div>
   </footer>
 
