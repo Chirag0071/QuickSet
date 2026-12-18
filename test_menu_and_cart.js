@@ -41,6 +41,10 @@ function it(testName, fn) {
 const htmlPath = path.join(__dirname, 'app.html');
 const htmlContent = fs.readFileSync(htmlPath, 'utf8');
 
+// Load app1.css
+const cssPath = path.join(__dirname, 'app1.css');
+const cssContent = fs.readFileSync(cssPath, 'utf8');
+
 // Helper to extract food cards and attributes from app.html
 function parseFoodCards(html) {
   const cardRegex = /<article\s+class="food-card"([\s\S]*?)<\/article>/g;
@@ -291,6 +295,50 @@ describe('Cart Calculations and Precision (app2.js)', () => {
     assert.strictEqual(totals.deliveryFee, 0.00);
     assert.strictEqual(totals.total, expectedSubtotal);
     assert.strictEqual(totals.totalItemCount, foodCards.length);
+  });
+});
+
+// =========================================================================
+// TEST SUITE 4: Visual Design & Theme Elements (3D Images & Light Palette)
+// =========================================================================
+describe('Visual Design & Light Theme Elements (3D Images & Color Palette)', () => {
+  it('should verify presence of 3D food images in all food cards in app.html', () => {
+    assert.ok(foodCards.length > 0, 'Food catalog must not be empty');
+    foodCards.forEach(card => {
+      const hasImgTag = /<img[^>]+class="[^"]*food-(?:3d-)?img[^"]*"[^>]*>/i.test(card.rawHtml);
+      const has3dIndicator = /3d/i.test(card.rawHtml);
+      assert.ok(
+        hasImgTag && has3dIndicator,
+        `Card ${card.id} (${card.name}) must contain a 3D food <img> element with 3D attributes`
+      );
+      assert.ok(
+        !card.rawHtml.includes('class="food-emoji"'),
+        `Card ${card.id} (${card.name}) should not use legacy emoji spans`
+      );
+    });
+  });
+
+  it('should ensure the CSS file contains the required light color palette values (#FACFE9 and #EB4B76)', () => {
+    const upperCss = cssContent.toUpperCase();
+    assert.ok(
+      upperCss.includes('#FACFE9'),
+      'app1.css must contain the light color palette value #FACFE9'
+    );
+    assert.ok(
+      upperCss.includes('#EB4B76'),
+      'app1.css must contain the light color palette value #EB4B76'
+    );
+  });
+
+  it('should style 3D food images in CSS with visual depth and modern card effects', () => {
+    assert.ok(
+      cssContent.includes('.food-3d-img') || cssContent.includes('.food-img'),
+      'app1.css must define styling rules for food images'
+    );
+    assert.ok(
+      cssContent.includes('filter') || cssContent.includes('transform') || cssContent.includes('box-shadow'),
+      'app1.css should apply depth/shadow or transform effects for 3D visual aesthetic'
+    );
   });
 });
 
